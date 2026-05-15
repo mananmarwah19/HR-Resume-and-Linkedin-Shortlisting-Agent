@@ -249,4 +249,4 @@ After running on 5 test resumes against the Senior Python Developer JD:
 
 Built for the **AI Enablement Internship — Travel Corporation India Ltd.**  
 Stack: Python · Anthropic Claude · Pydantic · Streamlit · pdfplumber  
-License: MIT (internship educational use)
+Manan Marwah
